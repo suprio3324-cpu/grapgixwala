@@ -1,0 +1,1124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>GRAPHIX WALA — Creative Digital Agency | Design • Brand • Inspire</title>
+<meta name="description" content="GRAPHIX WALA is a premium creative digital agency specializing in graphic design, branding, web development, digital marketing, and SEO. We design, brand, and inspire businesses to grow.">
+<meta name="keywords" content="graphic design agency, branding agency, web design, web development, digital marketing, SEO, logo design, UI UX design, GRAPHIX WALA">
+<meta name="robots" content="index, follow">
+<meta name="author" content="GRAPHIX WALA">
+<link rel="canonical" href="https://www.graphixwala.com/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="GRAPHIX WALA — Design • Brand • Inspire">
+<meta property="og:description" content="A premium creative digital agency crafting brands that stand out — design, development, and marketing under one roof.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1558655146-d09347e92766?q=80&w=1200&auto=format&fit=crop">
+<meta property="og:url" content="https://www.graphixwala.com/">
+<meta property="og:site_name" content="GRAPHIX WALA">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GRAPHIX WALA — Design • Brand • Inspire">
+<meta name="twitter:description" content="A premium creative digital agency crafting brands that stand out.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1558655146-d09347e92766?q=80&w=1200&auto=format&fit=crop">
+
+<!-- Favicon -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23000'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Arial Black' fill='%23ffcb06' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
+
+<!-- Schema.org -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "GRAPHIX WALA",
+  "image": "https://images.unsplash.com/photo-1558655146-d09347e92766",
+  "description": "Premium creative digital agency offering graphic design, branding, web development, and digital marketing services.",
+  "url": "https://www.graphixwala.com",
+  "telephone": "+91-98765-43210",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "12 Creative Lane, Andheri West",
+    "addressLocality": "Mumbai",
+    "addressRegion": "MH",
+    "postalCode": "400058",
+    "addressCountry": "IN"
+  },
+  "sameAs": [
+    "https://facebook.com/graphixwala",
+    "https://instagram.com/graphixwala",
+    "https://linkedin.com/company/graphixwala"
+  ]
+}
+</script>
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Icons -->
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    darkMode: 'class',
+    theme: {
+      extend: {
+        colors: {
+          primary: '#ffcb06',
+          secondary: '#000000',
+          accent: '#ffffff',
+          support: '#2B2B2B',
+        },
+        fontFamily: {
+          display: ['"Space Grotesk"', 'sans-serif'],
+          body: ['"Inter"', 'sans-serif'],
+        },
+        boxShadow: {
+          glow: '0 0 40px rgba(255,203,6,0.25)',
+          card: '0 10px 40px rgba(0,0,0,0.45)',
+        },
+        borderRadius: {
+          '4xl': '2rem',
+        }
+      }
+    }
+  }
+</script>
+
+<style>
+  :root{
+    --primary:#ffcb06;
+    --secondary:#000000;
+    --accent:#ffffff;
+    --support:#2B2B2B;
+  }
+  *{ scroll-behavior:smooth; }
+  html{ scroll-padding-top:90px; }
+  body{
+    background:#000;
+    color:#f2f2f2;
+    font-family:'Inter', sans-serif;
+    overflow-x:hidden;
+    cursor:default;
+  }
+  h1,h2,h3,h4,.font-display{ font-family:'Space Grotesk', sans-serif; }
+
+  ::selection{ background:var(--primary); color:#000; }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar{ width:8px; }
+  ::-webkit-scrollbar-track{ background:#0a0a0a; }
+  ::-webkit-scrollbar-thumb{ background:#3a3a3a; border-radius:8px; }
+  ::-webkit-scrollbar-thumb:hover{ background:var(--primary); }
+
+  /* Grain / halftone texture overlay */
+  .grain{
+    position:fixed; inset:0; pointer-events:none; z-index:2;
+    opacity:0.035; mix-blend-mode:overlay;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  /* Glassmorphism */
+  .glass{
+    background:rgba(255,255,255,0.045);
+    backdrop-filter:blur(18px) saturate(140%);
+    -webkit-backdrop-filter:blur(18px) saturate(140%);
+    border:1px solid rgba(255,255,255,0.08);
+  }
+  .glass-strong{
+    background:rgba(20,20,20,0.65);
+    backdrop-filter:blur(24px) saturate(160%);
+    -webkit-backdrop-filter:blur(24px) saturate(160%);
+    border:1px solid rgba(255,255,255,0.09);
+  }
+
+  /* Loader */
+  #loader{
+    position:fixed; inset:0; z-index:9999; background:#000;
+    display:flex; align-items:center; justify-content:center;
+    transition:opacity .6s ease, visibility .6s ease;
+  }
+  #loader.hide{ opacity:0; visibility:hidden; }
+  .loader-mark{
+    font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:2.2rem;
+    color:#fff; letter-spacing:.02em; display:flex; gap:.15rem; overflow:hidden;
+  }
+  .loader-mark span{ display:inline-block; animation:loaderPop 1.1s cubic-bezier(.6,.2,.1,1) infinite; }
+  .loader-mark span:nth-child(1){ color:var(--primary); animation-delay:0s;}
+  .loader-mark span:nth-child(n+2){ animation-delay:.06s; }
+  @keyframes loaderPop{
+    0%,100%{ transform:translateY(0); opacity:.5;}
+    50%{ transform:translateY(-8px); opacity:1;}
+  }
+
+  /* Scroll progress */
+  #progress-bar{
+    position:fixed; top:0; left:0; height:3px; width:0%;
+    background:linear-gradient(90deg,var(--primary),#fff6c9);
+    z-index:9998; transition:width .1s linear;
+  }
+
+  /* Custom cursor */
+  .cursor-dot, .cursor-ring{
+    position:fixed; top:0; left:0; pointer-events:none; z-index:9997;
+    border-radius:50%; transform:translate(-50%,-50%);
+    transition:opacity .3s ease;
+  }
+  .cursor-dot{ width:6px; height:6px; background:var(--primary); }
+  .cursor-ring{ width:34px; height:34px; border:1.5px solid rgba(255,203,6,0.5); transition:transform .15s ease, width .2s, height .2s; }
+  @media (hover:none), (pointer:coarse){ .cursor-dot,.cursor-ring{ display:none; } }
+
+  /* Nav */
+  #navbar{ transition:background .4s ease, padding .4s ease, border-color .4s ease; }
+  #navbar.scrolled{ background:rgba(0,0,0,0.75); backdrop-filter:blur(16px); border-bottom:1px solid rgba(255,255,255,0.08); }
+
+  /* Buttons */
+  .btn-primary{
+    background:var(--primary); color:#000; font-weight:700;
+    box-shadow:0 8px 24px rgba(255,203,6,0.25);
+    transition:transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s ease, background .3s ease;
+  }
+  .btn-primary:hover{ transform:translateY(-3px) scale(1.02); box-shadow:0 14px 34px rgba(255,203,6,0.4); }
+  .btn-outline{
+    border:1.5px solid rgba(255,255,255,0.25); color:#fff; font-weight:600;
+    transition:all .35s ease;
+  }
+  .btn-outline:hover{ border-color:var(--primary); background:rgba(255,203,6,0.08); transform:translateY(-3px); }
+
+  /* Reveal animation */
+  .reveal{ opacity:0; transform:translateY(36px); transition:opacity .8s cubic-bezier(.2,.7,.2,1), transform .8s cubic-bezier(.2,.7,.2,1); }
+  .reveal.in{ opacity:1; transform:translateY(0); }
+  .reveal-scale{ opacity:0; transform:scale(.92); transition:opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); }
+  .reveal-scale.in{ opacity:1; transform:scale(1); }
+
+  /* Marquee */
+  .marquee-track{ display:flex; gap:4rem; animation:marquee 28s linear infinite; width:max-content; }
+  @keyframes marquee{ from{ transform:translateX(0);} to{ transform:translateX(-50%);} }
+
+  /* Cards */
+  .service-card, .feature-card, .price-card, .blog-card{
+    transition:transform .45s cubic-bezier(.2,.7,.2,1), box-shadow .45s ease, border-color .45s ease;
+  }
+  .service-card:hover, .feature-card:hover, .blog-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 50px rgba(0,0,0,.55);
+    border-color:rgba(255,203,6,0.35);
+  }
+  .price-card.featured:hover{ transform:translateY(-10px) scale(1.02); }
+
+  .icon-wrap{
+    transition:transform .5s cubic-bezier(.3,.7,.2,1), background .4s ease;
+  }
+  .service-card:hover .icon-wrap, .feature-card:hover .icon-wrap{
+    transform:rotate(-8deg) scale(1.08);
+    background:var(--primary) !important;
+    color:#000 !important;
+  }
+
+  /* Blob glow */
+  .blob{ filter:blur(90px); opacity:.35; }
+
+  /* Floating shapes */
+  @keyframes float1{ 0%,100%{ transform:translate(0,0) rotate(0deg);} 50%{ transform:translate(14px,-24px) rotate(8deg);} }
+  @keyframes float2{ 0%,100%{ transform:translate(0,0) rotate(0deg);} 50%{ transform:translate(-18px,18px) rotate(-6deg);} }
+  @keyframes float3{ 0%,100%{ transform:translate(0,0) scale(1);} 50%{ transform:translate(10px,10px) scale(1.06);} }
+  .float-1{ animation:float1 7s ease-in-out infinite; }
+  .float-2{ animation:float2 8s ease-in-out infinite; }
+  .float-3{ animation:float3 6s ease-in-out infinite; }
+
+  /* Portfolio filter buttons */
+  .filter-btn{ transition:all .3s ease; }
+  .filter-btn.active{ background:var(--primary); color:#000; }
+
+  .portfolio-item{ transition:transform .5s ease, opacity .4s ease; }
+  .portfolio-item .overlay{ opacity:0; transition:opacity .4s ease; }
+  .portfolio-item:hover .overlay{ opacity:1; }
+  .portfolio-item:hover img{ transform:scale(1.08); }
+  .portfolio-item img{ transition:transform .6s cubic-bezier(.2,.7,.2,1); }
+  .portfolio-item.hide{ display:none; }
+
+  /* Modal */
+  #project-modal{ transition:opacity .35s ease, visibility .35s ease; }
+  #project-modal.hidden-modal{ opacity:0; visibility:hidden; }
+  #project-modal .modal-box{ transition:transform .4s cubic-bezier(.2,.7,.2,1); }
+  #project-modal.hidden-modal .modal-box{ transform:translateY(30px) scale(.96); }
+
+  /* Accordion */
+  .faq-answer{ max-height:0; overflow:hidden; transition:max-height .45s ease; }
+  .faq-item.open .faq-answer{ max-height:400px; }
+  .faq-item.open .faq-icon{ transform:rotate(45deg); }
+  .faq-icon{ transition:transform .35s ease; }
+
+  /* Timeline */
+  .timeline-line{ background:linear-gradient(180deg, var(--primary), rgba(255,203,6,0)); }
+
+  /* Testimonial dots */
+  .dot{ transition:all .3s ease; }
+  .dot.active{ background:var(--primary); width:24px; border-radius:9999px; }
+
+  /* Back to top */
+  #back-to-top{ transition:opacity .35s ease, transform .35s ease, visibility .35s ease; }
+  #back-to-top.show{ opacity:1; visibility:visible; transform:translateY(0); }
+  #back-to-top{ opacity:0; visibility:hidden; transform:translateY(16px); }
+
+  /* WhatsApp pulse */
+  .pulse-ring{ animation:pulseRing 2.2s cubic-bezier(0,0,.2,1) infinite; }
+  @keyframes pulseRing{
+    0%{ box-shadow:0 0 0 0 rgba(37,211,102,.55); }
+    70%{ box-shadow:0 0 0 16px rgba(37,211,102,0); }
+    100%{ box-shadow:0 0 0 0 rgba(37,211,102,0); }
+  }
+
+  /* Text gradient */
+  .text-gold{ background:linear-gradient(180deg,#ffe27a,var(--primary) 60%); -webkit-background-clip:text; background-clip:text; color:transparent; }
+
+  /* Section eyebrow */
+  .eyebrow{ letter-spacing:.22em; font-size:.72rem; font-weight:700; color:var(--primary); }
+
+  @media (prefers-reduced-motion: reduce){
+    *{ animation:none !important; transition:none !important; }
+  }
+
+  .noise-btn:active{ transform:scale(.96); }
+
+  input:focus, textarea:focus, button:focus-visible, a:focus-visible{
+    outline:2px solid var(--primary); outline-offset:2px;
+  }
+
+  .lazy-img{ background:linear-gradient(110deg,#151515 8%,#1e1e1e 18%,#151515 33%); background-size:200% 100%; animation:shimmer 1.6s linear infinite; }
+  @keyframes shimmer{ to{ background-position-x:-200%; } }
+</style>
+</head>
+<body class="bg-black text-white font-body antialiased">
+
+<!-- Loader -->
+<div id="loader" aria-hidden="true">
+  <div class="loader-mark">
+    <span>G</span><span>R</span><span>A</span><span>P</span><span>H</span><span>I</span><span>X</span>
+  </div>
+</div>
+
+<div class="grain"></div>
+<div id="progress-bar"></div>
+<div class="cursor-dot" id="cursor-dot"></div>
+<div class="cursor-ring" id="cursor-ring"></div>
+
+<!-- ============ NAVBAR ============ -->
+<header id="navbar" class="fixed top-0 left-0 w-full z-50 px-5 md:px-10 py-4">
+  <div class="max-w-7xl mx-auto flex items-center justify-between">
+    <a href="#home" class="flex items-center gap-2.5 group">
+      <span class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center font-display font-bold text-black text-lg group-hover:rotate-[-8deg] transition-transform duration-500">G</span>
+      <span class="font-display font-bold text-lg tracking-tight">GRAPHIX <span class="text-primary">WALA</span></span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-white/80">
+      <a href="#about" class="hover:text-primary transition-colors">About</a>
+      <a href="#services" class="hover:text-primary transition-colors">Services</a>
+      <a href="#portfolio" class="hover:text-primary transition-colors">Portfolio</a>
+      <a href="#process" class="hover:text-primary transition-colors">Process</a>
+      <a href="#pricing" class="hover:text-primary transition-colors">Pricing</a>
+      <a href="#blog" class="hover:text-primary transition-colors">Blog</a>
+      <a href="#contact" class="hover:text-primary transition-colors">Contact</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="#contact" class="hidden md:inline-flex btn-primary px-5 py-2.5 rounded-full text-sm noise-btn">Get Free Consultation</a>
+      <button id="menu-btn" aria-label="Open menu" class="lg:hidden w-10 h-10 rounded-lg glass flex items-center justify-center">
+        <i data-lucide="menu" class="w-5 h-5"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile menu -->
+  <div id="mobile-menu" class="lg:hidden fixed inset-0 top-0 left-0 w-full h-screen bg-black/97 backdrop-blur-xl translate-x-full transition-transform duration-500 ease-out z-40 flex flex-col">
+    <div class="flex items-center justify-between px-5 py-4 border-b border-white/10">
+      <span class="font-display font-bold text-lg">GRAPHIX <span class="text-primary">WALA</span></span>
+      <button id="menu-close" aria-label="Close menu" class="w-10 h-10 rounded-lg glass flex items-center justify-center">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+    </div>
+    <nav class="flex flex-col gap-1 p-6 text-xl font-display">
+      <a href="#about" class="mobile-link py-4 border-b border-white/5">About</a>
+      <a href="#services" class="mobile-link py-4 border-b border-white/5">Services</a>
+      <a href="#portfolio" class="mobile-link py-4 border-b border-white/5">Portfolio</a>
+      <a href="#process" class="mobile-link py-4 border-b border-white/5">Process</a>
+      <a href="#pricing" class="mobile-link py-4 border-b border-white/5">Pricing</a>
+      <a href="#blog" class="mobile-link py-4 border-b border-white/5">Blog</a>
+      <a href="#contact" class="mobile-link py-4">Contact</a>
+    </nav>
+    <a href="#contact" class="mobile-link mx-6 mt-auto mb-8 btn-primary text-center px-6 py-4 rounded-full">Get Free Consultation</a>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section id="home" class="relative min-h-screen flex items-center pt-32 pb-20 px-5 md:px-10 overflow-hidden">
+  <div class="absolute -top-40 -left-40 w-[32rem] h-[32rem] bg-primary blob rounded-full"></div>
+  <div class="absolute bottom-0 -right-40 w-[28rem] h-[28rem] bg-primary blob rounded-full opacity-20"></div>
+
+  <!-- floating shapes -->
+  <div class="hidden md:block absolute top-32 right-[12%] w-16 h-16 border border-primary/40 rounded-2xl rotate-12 float-1"></div>
+  <div class="hidden md:block absolute bottom-40 right-[22%] w-10 h-10 bg-primary/20 rounded-full float-2"></div>
+  <div class="hidden md:block absolute top-1/2 right-[6%] w-6 h-6 bg-primary rounded-sm rotate-45 float-3"></div>
+  <div class="hidden lg:block absolute bottom-24 left-[8%] w-20 h-20 border-2 border-white/10 rounded-full float-2"></div>
+
+  <div class="max-w-7xl mx-auto w-full relative z-10 grid lg:grid-cols-12 gap-12 items-center">
+    <div class="lg:col-span-7 reveal">
+      <div class="inline-flex items-center gap-2 glass rounded-full px-4 py-2 mb-7">
+        <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+        <span class="text-xs font-semibold tracking-wide text-white/80">Now booking projects for Q3 2026</span>
+      </div>
+      <h1 class="font-display font-bold leading-[1.02] text-[2.6rem] sm:text-6xl md:text-7xl">
+        We Design.<br>
+        We <span class="text-gold">Brand.</span><br>
+        We Inspire.
+      </h1>
+      <p class="mt-7 text-lg text-white/60 max-w-xl leading-relaxed">
+        GRAPHIX WALA is a full-service creative studio that turns ambitious brands into
+        unforgettable experiences — through design, digital marketing, and technology that performs.
+      </p>
+      <div class="mt-10 flex flex-wrap gap-4">
+        <a href="#contact" class="btn-primary noise-btn px-8 py-4 rounded-full text-base inline-flex items-center gap-2">
+          Get Free Consultation <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+        </a>
+        <a href="#portfolio" class="btn-outline noise-btn px-8 py-4 rounded-full text-base inline-flex items-center gap-2">
+          <i data-lucide="play" class="w-4 h-4"></i> View Portfolio
+        </a>
+      </div>
+
+      <div class="mt-14 flex flex-wrap gap-x-10 gap-y-4">
+        <div><span class="font-display font-bold text-3xl counter" data-target="320">0</span><span class="text-primary font-display font-bold text-3xl">+</span><p class="text-xs text-white/50 mt-1">Projects Delivered</p></div>
+        <div><span class="font-display font-bold text-3xl counter" data-target="180">0</span><span class="text-primary font-display font-bold text-3xl">+</span><p class="text-xs text-white/50 mt-1">Happy Clients</p></div>
+        <div><span class="font-display font-bold text-3xl counter" data-target="8">0</span><span class="text-primary font-display font-bold text-3xl">Yrs</span><p class="text-xs text-white/50 mt-1">In Business</p></div>
+      </div>
+    </div>
+
+    <div class="lg:col-span-5 relative reveal-scale">
+      <div class="relative rounded-4xl overflow-hidden glass-strong p-3 shadow-card">
+        <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?q=80&w=900&auto=format&fit=crop"
+             alt="Creative designer working on brand identity at GRAPHIX WALA studio"
+             loading="eager" width="900" height="1100"
+             class="rounded-[1.4rem] w-full h-[420px] md:h-[520px] object-cover">
+      </div>
+      <div class="absolute -bottom-8 -left-8 glass-strong rounded-3xl p-5 w-52 shadow-card hidden sm:block float-1">
+        <div class="flex -space-x-3 mb-3">
+          <img class="w-8 h-8 rounded-full border-2 border-black" src="https://randomuser.me/api/portraits/women/44.jpg" alt="Client avatar" loading="lazy">
+          <img class="w-8 h-8 rounded-full border-2 border-black" src="https://randomuser.me/api/portraits/men/32.jpg" alt="Client avatar" loading="lazy">
+          <img class="w-8 h-8 rounded-full border-2 border-black" src="https://randomuser.me/api/portraits/women/68.jpg" alt="Client avatar" loading="lazy">
+        </div>
+        <p class="text-sm font-semibold">4.9/5 rating</p>
+        <p class="text-xs text-white/50">from 180+ reviews</p>
+      </div>
+      <div class="absolute -top-6 -right-4 glass-strong rounded-2xl px-4 py-3 shadow-card hidden sm:flex items-center gap-2 float-2">
+        <i data-lucide="trending-up" class="w-4 h-4 text-primary"></i>
+        <span class="text-xs font-semibold">+128% Avg. ROI</span>
+      </div>
+    </div>
+  </div>
+
+  <a href="#trusted" aria-label="Scroll down" class="absolute bottom-8 left-1/2 -translate-x-1/2 hidden md:flex flex-col items-center gap-2 text-white/40 text-xs">
+    <span>Scroll</span>
+    <i data-lucide="chevron-down" class="w-4 h-4 animate-bounce"></i>
+  </a>
+</section>
+
+<!-- ============ TRUSTED BY ============ -->
+<section id="trusted" class="py-16 border-y border-white/5 overflow-hidden">
+  <p class="text-center text-xs tracking-[0.25em] text-white/40 mb-8 uppercase">Trusted by ambitious brands</p>
+  <div class="relative">
+    <div class="absolute left-0 top-0 w-24 h-full bg-gradient-to-r from-black to-transparent z-10"></div>
+    <div class="absolute right-0 top-0 w-24 h-full bg-gradient-to-l from-black to-transparent z-10"></div>
+    <div class="marquee-track" id="logo-track"></div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="py-28 px-5 md:px-10 relative">
+  <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+    <div class="relative reveal">
+      <div class="grid grid-cols-2 gap-4">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=600&auto=format&fit=crop" loading="lazy" alt="GRAPHIX WALA design team brainstorming" class="rounded-3xl object-cover w-full h-64 mt-8 shadow-card">
+        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=600&auto=format&fit=crop" loading="lazy" alt="Agency creative workspace" class="rounded-3xl object-cover w-full h-64 shadow-card">
+      </div>
+      <div class="absolute -bottom-8 left-1/2 -translate-x-1/2 glass-strong rounded-2xl px-6 py-4 shadow-card flex items-center gap-4 w-[85%]">
+        <div class="w-12 h-12 rounded-xl bg-primary flex items-center justify-center shrink-0">
+          <i data-lucide="award" class="w-6 h-6 text-black"></i>
+        </div>
+        <div>
+          <p class="font-display font-bold text-sm">8+ Years of Craft</p>
+          <p class="text-xs text-white/50">Award-winning creative team</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal">
+      <p class="eyebrow uppercase mb-3">Who We Are</p>
+      <h2 class="font-display font-bold text-4xl md:text-5xl leading-tight mb-6">
+        A studio built on <span class="text-gold">strategy,</span> not just style.
+      </h2>
+      <p class="text-white/60 leading-relaxed mb-6">
+        GRAPHIX WALA began with a simple belief — great design should do more than look good, it should
+        move people to act. Today we're a full-stack creative partner for founders and marketing teams
+        who want a brand that competes at the highest level, without the overhead of an in-house team.
+      </p>
+      <p class="text-white/60 leading-relaxed mb-8">
+        Our mission is to make premium branding and technology accessible to growing businesses. Our
+        vision is to become the most trusted creative partner for brands across South Asia by 2030.
+      </p>
+      <div class="grid sm:grid-cols-2 gap-5">
+        <div class="glass rounded-2xl p-5 flex gap-4">
+          <i data-lucide="target" class="w-6 h-6 text-primary shrink-0 mt-1"></i>
+          <div><p class="font-semibold text-sm mb-1">Our Mission</p><p class="text-xs text-white/50 leading-relaxed">Deliver design that drives measurable business growth.</p></div>
+        </div>
+        <div class="glass rounded-2xl p-5 flex gap-4">
+          <i data-lucide="eye" class="w-6 h-6 text-primary shrink-0 mt-1"></i>
+          <div><p class="font-semibold text-sm mb-1">Our Vision</p><p class="text-xs text-white/50 leading-relaxed">Be the most trusted creative studio in the region.</p></div>
+        </div>
+        <div class="glass rounded-2xl p-5 flex gap-4">
+          <i data-lucide="layers" class="w-6 h-6 text-primary shrink-0 mt-1"></i>
+          <div><p class="font-semibold text-sm mb-1">Our Approach</p><p class="text-xs text-white/50 leading-relaxed">Research-led design paired with data-driven marketing.</p></div>
+        </div>
+        <div class="glass rounded-2xl p-5 flex gap-4">
+          <i data-lucide="gem" class="w-6 h-6 text-primary shrink-0 mt-1"></i>
+          <div><p class="font-semibold text-sm mb-1">Experience</p><p class="text-xs text-white/50 leading-relaxed">320+ projects across 12 industries since 2018.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section id="services" class="py-28 px-5 md:px-10 bg-support/30 relative">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+      <p class="eyebrow uppercase mb-3">What We Do</p>
+      <h2 class="font-display font-bold text-4xl md:text-5xl mb-5">Our Services</h2>
+      <p class="text-white/60">Everything a modern brand needs to look sharp, sound right, and grow fast — under one roof.</p>
+    </div>
+    <div id="services-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </div>
+</section>
+
+<!-- ============ WHY CHOOSE US ============ -->
+<section id="why-us" class="py-28 px-5 md:px-10">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+      <p class="eyebrow uppercase mb-3">Why GRAPHIX WALA</p>
+      <h2 class="font-display font-bold text-4xl md:text-5xl mb-5">Why Choose Us</h2>
+      <p class="text-white/60">The advantages that make clients stay with us long after project one.</p>
+    </div>
+    <div id="why-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </div>
+</section>
+
+<!-- ============ PORTFOLIO ============ -->
+<section id="portfolio" class="py-28 px-5 md:px-10 bg-support/30">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-10 reveal">
+      <p class="eyebrow uppercase mb-3">Our Work</p>
+      <h2 class="font-display font-bold text-4xl md:text-5xl mb-5">Featured Portfolio</h2>
+      <p class="text-white/60">A glimpse into the brands we've helped design, build, and grow.</p>
+    </div>
+    <div id="filter-buttons" class="flex flex-wrap justify-center gap-3 mb-12"></div>
+    <div id="portfolio-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </div>
+</section>
+
+<!-- Portfolio Modal -->
+<div id="project-modal" class="hidden-modal fixed inset-0 z-[999] flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+  <div class="modal-box glass-strong rounded-4xl max-w-3xl w-full max-h-[88vh] overflow-y-auto relative shadow-card">
+    <button id="modal-close" aria-label="Close project details" class="absolute top-5 right-5 w-10 h-10 rounded-full bg-black/60 flex items-center justify-center z-10 hover:bg-primary hover:text-black transition-colors">
+      <i data-lucide="x" class="w-5 h-5"></i>
+    </button>
+    <img id="modal-img" src="" alt="" class="w-full h-72 object-cover rounded-t-4xl">
+    <div class="p-8">
+      <span id="modal-cat" class="eyebrow uppercase"></span>
+      <h3 id="modal-title" class="font-display font-bold text-3xl mt-2 mb-4"></h3>
+      <p id="modal-desc" class="text-white/60 leading-relaxed mb-6"></p>
+      <div class="grid grid-cols-3 gap-4 text-sm border-t border-white/10 pt-6">
+        <div><p class="text-white/40 text-xs mb-1">Client</p><p id="modal-client" class="font-semibold"></p></div>
+        <div><p class="text-white/40 text-xs mb-1">Timeline</p><p id="modal-timeline" class="font-semibold"></p></div>
+        <div><p class="text-white/40 text-xs mb-1">Service</p><p id="modal-service" class="font-semibold"></p></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ PROCESS ============ -->
+<section id="process" class="py-28 px-5 md:px-10">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+      <p class="eyebrow uppercase mb-3">How We Work</p>
+      <h2 class="font-display font-bold text-4xl md:text-5xl mb-5">Our Process</h2>
+      <p class="text-white/60">A clear, collaborative path from first call to launch day — and beyond.</p>
+    </div>
+    <div id="process-list" class="relative pl-10 md:pl-0"></div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section id="testimonials" class="py-28 px-5 md:px-10 bg-support/30 relative overflow-hidden">
+  <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[40rem] h-[40rem] bg-primary blob rounded-full opacity-10"></div>
+  <div class="max-w-3xl mx-auto text-center relative z-10">
+    <p class="eyebrow uppercase mb-3">Testimonials</p>
+    <h2 class="font-display font-bold text-4xl md:text-5xl mb-14">What Our Clients Say</h2>
+    <div id="testimonial-track" class="relative min-h-[280px]"></div>
+    <div id="testimonial-dots" class="flex justify-center gap-2 mt-8"></div>
+  </div>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section id="pricing" class="py-28 px-5 md:px-10">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+      <p class="eyebrow uppercase mb-3">Pricing</p>
+      <h2 class="font-display font-bold text-4xl md:text-5xl mb-5">Simple, Transparent Plans</h2>
+      <p class="text-white/60">Pick a plan that fits where your brand is today. Upgrade any time.</p>
+    </div>
+    <div id="pricing-grid" class="grid lg:grid-cols-3 gap-8 items-stretch"></div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" class="py-28 px-5 md:px-10 bg-support/30">
+  <div class="max-w-3xl mx-auto">
+    <div class="text-center mb-14 reveal">
+      <p class="eyebrow uppercase mb-3">Got Questions</p>
+      <h2 class="font-display font-bold text-4xl md:text-5xl">Frequently Asked Questions</h2>
+    </div>
+    <div id="faq-list" class="space-y-4"></div>
+  </div>
+</section>
+
+<!-- ============ BLOG ============ -->
+<section id="blog" class="py-28 px-5 md:px-10">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+      <p class="eyebrow uppercase mb-3">Insights</p>
+      <h2 class="font-display font-bold text-4xl md:text-5xl mb-5">Latest From Our Blog</h2>
+      <p class="text-white/60">Ideas on design, branding, and growth marketing from our team.</p>
+    </div>
+    <div id="blog-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="py-28 px-5 md:px-10 bg-support/30">
+  <div class="max-w-7xl mx-auto grid lg:grid-cols-5 gap-12">
+    <div class="lg:col-span-2 reveal">
+      <p class="eyebrow uppercase mb-3">Get In Touch</p>
+      <h2 class="font-display font-bold text-4xl mb-6">Let's Build Something Great</h2>
+      <p class="text-white/60 mb-8 leading-relaxed">Tell us about your project and we'll get back within 24 hours with a free consultation slot.</p>
+
+      <div class="space-y-5">
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-xl bg-primary/15 flex items-center justify-center"><i data-lucide="phone" class="w-5 h-5 text-primary"></i></div>
+          <div><p class="text-xs text-white/40">Call us</p><p class="font-semibold">+91 98765 43210</p></div>
+        </div>
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-xl bg-primary/15 flex items-center justify-center"><i data-lucide="mail" class="w-5 h-5 text-primary"></i></div>
+          <div><p class="text-xs text-white/40">Email us</p><p class="font-semibold">hello@graphixwala.com</p></div>
+        </div>
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-xl bg-primary/15 flex items-center justify-center"><i data-lucide="map-pin" class="w-5 h-5 text-primary"></i></div>
+          <div><p class="text-xs text-white/40">Visit us</p><p class="font-semibold">12 Creative Lane, Andheri West, Mumbai</p></div>
+        </div>
+      </div>
+
+      <div class="flex gap-3 mt-8">
+        <a href="#" aria-label="Facebook" class="w-11 h-11 rounded-full glass flex items-center justify-center hover:bg-primary hover:text-black transition-colors"><i data-lucide="facebook" class="w-4 h-4"></i></a>
+        <a href="#" aria-label="Instagram" class="w-11 h-11 rounded-full glass flex items-center justify-center hover:bg-primary hover:text-black transition-colors"><i data-lucide="instagram" class="w-4 h-4"></i></a>
+        <a href="#" aria-label="LinkedIn" class="w-11 h-11 rounded-full glass flex items-center justify-center hover:bg-primary hover:text-black transition-colors"><i data-lucide="linkedin" class="w-4 h-4"></i></a>
+        <a href="#" aria-label="Twitter" class="w-11 h-11 rounded-full glass flex items-center justify-center hover:bg-primary hover:text-black transition-colors"><i data-lucide="twitter" class="w-4 h-4"></i></a>
+      </div>
+    </div>
+
+    <div class="lg:col-span-3 reveal">
+      <form id="contact-form" class="glass-strong rounded-4xl p-6 md:p-10 shadow-card">
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div>
+            <label for="cf-name" class="text-xs text-white/50 mb-2 block">Full Name</label>
+            <input id="cf-name" required type="text" placeholder="Your name" class="w-full bg-black/40 border border-white/10 rounded-xl px-4 py-3.5 text-sm focus:border-primary transition-colors">
+          </div>
+          <div>
+            <label for="cf-email" class="text-xs text-white/50 mb-2 block">Email Address</label>
+            <input id="cf-email" required type="email" placeholder="you@company.com" class="w-full bg-black/40 border border-white/10 rounded-xl px-4 py-3.5 text-sm focus:border-primary transition-colors">
+          </div>
+          <div>
+            <label for="cf-phone" class="text-xs text-white/50 mb-2 block">Phone Number</label>
+            <input id="cf-phone" required type="tel" placeholder="+91 00000 00000" class="w-full bg-black/40 border border-white/10 rounded-xl px-4 py-3.5 text-sm focus:border-primary transition-colors">
+          </div>
+          <div>
+            <label for="cf-business" class="text-xs text-white/50 mb-2 block">Business Name</label>
+            <input id="cf-business" type="text" placeholder="Your company" class="w-full bg-black/40 border border-white/10 rounded-xl px-4 py-3.5 text-sm focus:border-primary transition-colors">
+          </div>
+        </div>
+        <div class="mt-5">
+          <label for="cf-message" class="text-xs text-white/50 mb-2 block">Message</label>
+          <textarea id="cf-message" required rows="4" placeholder="Tell us about your project..." class="w-full bg-black/40 border border-white/10 rounded-xl px-4 py-3.5 text-sm focus:border-primary transition-colors resize-none"></textarea>
+        </div>
+        <div class="flex flex-col sm:flex-row gap-4 mt-7">
+          <button type="submit" class="btn-primary noise-btn flex-1 py-4 rounded-full text-sm inline-flex items-center justify-center gap-2">
+            Send Message <i data-lucide="send" class="w-4 h-4"></i>
+          </button>
+          <a href="#contact" class="btn-outline noise-btn flex-1 py-4 rounded-full text-sm inline-flex items-center justify-center gap-2">
+            <i data-lucide="calendar" class="w-4 h-4"></i> Book Free Consultation
+          </a>
+        </div>
+        <p id="form-success" class="hidden text-primary text-sm mt-4 text-center">✓ Thanks! We'll be in touch within 24 hours.</p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Map placeholder -->
+  <div class="max-w-7xl mx-auto mt-12 reveal">
+    <div class="relative rounded-4xl overflow-hidden h-72 glass border border-white/10 flex items-center justify-center">
+      <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?q=80&w=1400&auto=format&fit=crop" loading="lazy" alt="Map placeholder showing GRAPHIX WALA studio location in Mumbai" class="absolute inset-0 w-full h-full object-cover opacity-40">
+      <div class="relative z-10 glass-strong rounded-2xl px-6 py-4 flex items-center gap-3">
+        <i data-lucide="map-pin" class="w-5 h-5 text-primary"></i>
+        <span class="text-sm font-semibold">12 Creative Lane, Andheri West, Mumbai — 400058</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="pt-20 pb-8 px-5 md:px-10 border-t border-white/10 bg-black">
+  <div class="max-w-7xl mx-auto grid sm:grid-cols-2 lg:grid-cols-5 gap-10 mb-14">
+    <div class="lg:col-span-2">
+      <a href="#home" class="flex items-center gap-2.5 mb-5">
+        <span class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center font-display font-bold text-black text-lg">G</span>
+        <span class="font-display font-bold text-lg">GRAPHIX <span class="text-primary">WALA</span></span>
+      </a>
+      <p class="text-white/50 text-sm leading-relaxed mb-6 max-w-xs">Design • Brand • Inspire. A premium creative studio helping ambitious brands look sharp and grow fast.</p>
+      <div class="flex gap-3">
+        <a href="#" aria-label="Facebook" class="w-10 h-10 rounded-full glass flex items-center justify-center hover:bg-primary hover:text-black transition-colors"><i data-lucide="facebook" class="w-4 h-4"></i></a>
+        <a href="#" aria-label="Instagram" class="w-10 h-10 rounded-full glass flex items-center justify-center hover:bg-primary hover:text-black transition-colors"><i data-lucide="instagram" class="w-4 h-4"></i></a>
+        <a href="#" aria-label="LinkedIn" class="w-10 h-10 rounded-full glass flex items-center justify-center hover:bg-primary hover:text-black transition-colors"><i data-lucide="linkedin" class="w-4 h-4"></i></a>
+        <a href="#" aria-label="Youtube" class="w-10 h-10 rounded-full glass flex items-center justify-center hover:bg-primary hover:text-black transition-colors"><i data-lucide="youtube" class="w-4 h-4"></i></a>
+      </div>
+    </div>
+    <div>
+      <p class="font-display font-semibold mb-5">Quick Links</p>
+      <ul class="space-y-3 text-sm text-white/50">
+        <li><a href="#about" class="hover:text-primary transition-colors">About Us</a></li>
+        <li><a href="#portfolio" class="hover:text-primary transition-colors">Portfolio</a></li>
+        <li><a href="#process" class="hover:text-primary transition-colors">Our Process</a></li>
+        <li><a href="#pricing" class="hover:text-primary transition-colors">Pricing</a></li>
+        <li><a href="#blog" class="hover:text-primary transition-colors">Blog</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="font-display font-semibold mb-5">Services</p>
+      <ul class="space-y-3 text-sm text-white/50">
+        <li><a href="#services" class="hover:text-primary transition-colors">Brand Identity</a></li>
+        <li><a href="#services" class="hover:text-primary transition-colors">Web Development</a></li>
+        <li><a href="#services" class="hover:text-primary transition-colors">Digital Marketing</a></li>
+        <li><a href="#services" class="hover:text-primary transition-colors">UI/UX Design</a></li>
+        <li><a href="#services" class="hover:text-primary transition-colors">SEO</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="font-display font-semibold mb-5">Newsletter</p>
+      <p class="text-sm text-white/50 mb-4">Get design tips & offers monthly.</p>
+      <form id="newsletter-form" class="flex gap-2">
+        <input type="email" required placeholder="Email address" class="w-full bg-white/5 border border-white/10 rounded-full px-4 py-2.5 text-sm focus:border-primary transition-colors">
+        <button type="submit" aria-label="Subscribe" class="w-11 h-11 shrink-0 rounded-full bg-primary text-black flex items-center justify-center hover:scale-105 transition-transform"><i data-lucide="arrow-right" class="w-4 h-4"></i></button>
+      </form>
+      <p id="newsletter-success" class="hidden text-primary text-xs mt-3">✓ Subscribed successfully!</p>
+    </div>
+  </div>
+  <div class="max-w-7xl mx-auto border-t border-white/10 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-white/40">
+    <p>&copy; <span id="year"></span> GRAPHIX WALA. All rights reserved.</p>
+    <div class="flex gap-6"><a href="#" class="hover:text-primary">Privacy Policy</a><a href="#" class="hover:text-primary">Terms of Service</a></div>
+  </div>
+</footer>
+
+<!-- Floating utility buttons -->
+<div class="fixed bottom-6 right-6 z-40 flex flex-col items-end gap-4">
+  <button id="back-to-top" aria-label="Back to top" class="w-12 h-12 rounded-full glass-strong flex items-center justify-center shadow-card hover:bg-primary hover:text-black transition-colors">
+    <i data-lucide="arrow-up" class="w-5 h-5"></i>
+  </button>
+  <a href="tel:+919876543210" aria-label="Call us" class="w-14 h-14 rounded-full bg-white text-black flex items-center justify-center shadow-card hover:scale-105 transition-transform">
+    <i data-lucide="phone" class="w-6 h-6"></i>
+  </a>
+  <a href="https://wa.me/919876543210" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="pulse-ring w-16 h-16 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-card hover:scale-105 transition-transform">
+    <i data-lucide="message-circle" class="w-7 h-7"></i>
+  </a>
+</div>
+
+<!-- Live chat placeholder -->
+<div id="live-chat" class="fixed bottom-6 left-6 z-40 hidden sm:block">
+  <button id="chat-toggle" aria-label="Open live chat" class="w-14 h-14 rounded-full glass-strong shadow-card flex items-center justify-center hover:bg-primary hover:text-black transition-colors">
+    <i data-lucide="headset" class="w-6 h-6"></i>
+  </button>
+  <div id="chat-box" class="hidden absolute bottom-20 left-0 w-72 glass-strong rounded-3xl shadow-card p-5">
+    <p class="font-semibold text-sm mb-1">Live Chat</p>
+    <p class="text-xs text-white/50 mb-4">Our team typically replies in a few minutes. This is a placeholder widget — connect your preferred chat provider here.</p>
+    <a href="#contact" class="btn-primary text-xs px-4 py-2.5 rounded-full inline-block">Start a conversation</a>
+  </div>
+</div>
+
+<script>
+lucide.createIcons();
+document.getElementById('year').textContent = new Date().getFullYear();
+
+/* ---------- Page Loader ---------- */
+window.addEventListener('load', () => {
+  setTimeout(()=> document.getElementById('loader').classList.add('hide'), 500);
+});
+
+/* ---------- Scroll progress + navbar state ---------- */
+const progressBar = document.getElementById('progress-bar');
+const navbar = document.getElementById('navbar');
+const backToTop = document.getElementById('back-to-top');
+window.addEventListener('scroll', () => {
+  const h = document.documentElement;
+  const scrolled = (h.scrollTop) / (h.scrollHeight - h.clientHeight) * 100;
+  progressBar.style.width = scrolled + '%';
+  navbar.classList.toggle('scrolled', h.scrollTop > 40);
+  backToTop.classList.toggle('show', h.scrollTop > 500);
+}, {passive:true});
+backToTop.addEventListener('click', ()=> window.scrollTo({top:0, behavior:'smooth'}));
+
+/* ---------- Mobile menu ---------- */
+const menuBtn = document.getElementById('menu-btn');
+const menuClose = document.getElementById('menu-close');
+const mobileMenu = document.getElementById('mobile-menu');
+menuBtn.addEventListener('click', ()=> mobileMenu.classList.remove('translate-x-full'));
+menuClose.addEventListener('click', ()=> mobileMenu.classList.add('translate-x-full'));
+document.querySelectorAll('.mobile-link').forEach(l=>l.addEventListener('click', ()=> mobileMenu.classList.add('translate-x-full')));
+
+/* ---------- Custom cursor ---------- */
+const dot = document.getElementById('cursor-dot');
+const ring = document.getElementById('cursor-ring');
+if(window.matchMedia('(hover:hover)').matches){
+  window.addEventListener('mousemove', e=>{
+    dot.style.left = e.clientX+'px'; dot.style.top = e.clientY+'px';
+    ring.style.left = e.clientX+'px'; ring.style.top = e.clientY+'px';
+  });
+  document.querySelectorAll('a,button').forEach(el=>{
+    el.addEventListener('mouseenter', ()=>{ ring.style.width='54px'; ring.style.height='54px'; ring.style.borderColor='rgba(255,203,6,0.9)'; });
+    el.addEventListener('mouseleave', ()=>{ ring.style.width='34px'; ring.style.height='34px'; ring.style.borderColor='rgba(255,203,6,0.5)'; });
+  });
+}
+
+/* ---------- Scroll reveal ---------- */
+const revealObserver = new IntersectionObserver((entries)=>{
+  entries.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add('in'); revealObserver.unobserve(en.target);} });
+},{threshold:0.15});
+document.querySelectorAll('.reveal, .reveal-scale').forEach(el=>revealObserver.observe(el));
+
+/* ---------- Counters ---------- */
+const counterObserver = new IntersectionObserver((entries)=>{
+  entries.forEach(en=>{
+    if(en.isIntersecting){
+      const el = en.target; const target = +el.dataset.target; let cur = 0;
+      const step = Math.max(1, Math.ceil(target/60));
+      const tick = ()=>{ cur += step; if(cur>=target){ el.textContent = target; } else { el.textContent = cur; requestAnimationFrame(tick);} };
+      tick(); counterObserver.unobserve(el);
+    }
+  });
+},{threshold:0.6});
+document.querySelectorAll('.counter').forEach(el=>counterObserver.observe(el));
+
+/* ================= DATA-DRIVEN SECTIONS ================= */
+
+/* Trusted-by logos (text wordmarks as placeholders) */
+const clients = ["NEXORA","URBAN LEAF","PIXEL & CO","VERVE","STRATA","BLOOMBOX","KAIROS","ALTITUDE"];
+const logoTrack = document.getElementById('logo-track');
+[...clients, ...clients].forEach(name=>{
+  const el = document.createElement('span');
+  el.className = "font-display font-bold text-2xl text-white/25 tracking-wider whitespace-nowrap";
+  el.textContent = name;
+  logoTrack.appendChild(el);
+});
+
+/* Services */
+const services = [
+  {icon:'palette', title:'Graphic Design', desc:'Eye-catching visuals crafted to communicate your brand story clearly.'},
+  {icon:'sparkles', title:'Logo Design', desc:'Distinctive marks that make your business instantly recognizable.'},
+  {icon:'layers', title:'Brand Identity', desc:'Complete visual systems — colors, type, and guidelines that scale.'},
+  {icon:'share-2', title:'Social Media Management', desc:'Content calendars and creative that keep your audience engaged.'},
+  {icon:'megaphone', title:'Digital Marketing', desc:'Full-funnel strategies that turn attention into paying customers.'},
+  {icon:'thumbs-up', title:'Facebook & Instagram Ads', desc:'High-converting ad creative and targeting for social platforms.'},
+  {icon:'search', title:'Google Ads', desc:'ROI-focused PPC campaigns across Search, Display, and YouTube.'},
+  {icon:'trending-up', title:'SEO', desc:'Technical, on-page, and content SEO that ranks and stays ranked.'},
+  {icon:'monitor', title:'Website Design', desc:'Modern, conversion-focused interfaces tailored to your brand.'},
+  {icon:'code-2', title:'Website Development', desc:'Fast, scalable websites built with modern frameworks.'},
+  {icon:'globe', title:'WordPress Development', desc:'Custom WordPress builds that are easy for your team to manage.'},
+  {icon:'figma', title:'UI/UX Design', desc:'Research-backed product design focused on usability and delight.'},
+  {icon:'film', title:'Motion Graphics', desc:'Animated visuals that bring static brand assets to life.'},
+  {icon:'scissors', title:'Video Editing', desc:'Polished video content optimized for every platform.'},
+  {icon:'pen-tool', title:'Content Writing', desc:'Copy that sounds human and converts — web, ads, and social.'},
+  {icon:'printer', title:'Print Design', desc:'Brochures, business cards, and collateral that feel premium.'},
+  {icon:'package', title:'Packaging Design', desc:'Shelf-ready packaging that stands out and builds trust.'},
+  {icon:'file-text', title:'DTP Services', desc:'Precise desktop publishing for catalogs, reports, and manuals.'},
+];
+const servicesGrid = document.getElementById('services-grid');
+services.forEach((s,i)=>{
+  const card = document.createElement('div');
+  card.className = "service-card reveal glass rounded-3xl p-7 border border-white/5";
+  card.style.transitionDelay = (i%3)*0.06+'s';
+  card.innerHTML = `
+    <div class="icon-wrap w-14 h-14 rounded-2xl bg-primary/15 text-primary flex items-center justify-center mb-6">
+      <i data-lucide="${s.icon}" class="w-6 h-6"></i>
+    </div>
+    <h3 class="font-display font-semibold text-lg mb-2">${s.title}</h3>
+    <p class="text-sm text-white/50 leading-relaxed">${s.desc}</p>`;
+  servicesGrid.appendChild(card);
+});
+
+/* Why choose us */
+const whyUs = [
+  {icon:'users', title:'Creative Team', desc:'Senior designers & strategists, not freelancers passed around.'},
+  {icon:'zap', title:'Fast Delivery', desc:'Streamlined workflows that ship without compromising quality.'},
+  {icon:'wallet', title:'Affordable Pricing', desc:'Premium output at pricing built for growing businesses.'},
+  {icon:'headset', title:'Dedicated Support', desc:'A real point of contact — always reachable, always accountable.'},
+  {icon:'badge-check', title:'High Quality', desc:'Every deliverable goes through a strict multi-step review.'},
+  {icon:'target', title:'Result Driven', desc:'We measure success in leads, sales, and brand recall — not likes.'},
+];
+const whyGrid = document.getElementById('why-grid');
+whyUs.forEach((w,i)=>{
+  const card = document.createElement('div');
+  card.className = "feature-card reveal glass rounded-3xl p-7 border border-white/5 text-center";
+  card.style.transitionDelay = (i%3)*0.06+'s';
+  card.innerHTML = `
+    <div class="icon-wrap w-16 h-16 mx-auto rounded-2xl bg-primary/15 text-primary flex items-center justify-center mb-5">
+      <i data-lucide="${w.icon}" class="w-7 h-7"></i>
+    </div>
+    <h3 class="font-display font-semibold text-lg mb-2">${w.title}</h3>
+    <p class="text-sm text-white/50 leading-relaxed">${w.desc}</p>`;
+  whyGrid.appendChild(card);
+});
+
+/* Portfolio */
+const portfolioItems = [
+  {cat:'Branding', title:'Nexora Rebrand', client:'Nexora Tech', timeline:'6 weeks', service:'Brand Identity', img:'https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?q=80&w=800&auto=format&fit=crop', desc:'A full brand identity overhaul for a fintech startup, including logo, guidelines, and pitch deck design.'},
+  {cat:'Social Media', title:'Urban Leaf Campaign', client:'Urban Leaf Cafe', timeline:'3 months', service:'Social Media Management', img:'https://images.unsplash.com/photo-1611926653458-09294b3142bf?q=80&w=800&auto=format&fit=crop', desc:'Ongoing content strategy and design that grew organic engagement by 4x in one quarter.'},
+  {cat:'Website', title:'Strata Real Estate', client:'Strata Group', timeline:'8 weeks', service:'Website Development', img:'https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?q=80&w=800&auto=format&fit=crop', desc:'A fast, SEO-optimized property listing platform built on a modern headless stack.'},
+  {cat:'Print Design', title:'Bloombox Packaging Kit', client:'Bloombox', timeline:'4 weeks', service:'Print & Packaging Design', img:'https://images.unsplash.com/photo-1607083206968-13611e3d76db?q=80&w=800&auto=format&fit=crop', desc:'Premium print collateral and packaging design for a subscription flower brand.'},
+  {cat:'Logo', title:'Kairos Wordmark', client:'Kairos Studio', timeline:'2 weeks', service:'Logo Design', img:'https://images.unsplash.com/photo-1560472354-b33ff0c44a43?q=80&w=800&auto=format&fit=crop', desc:'A minimal, geometric wordmark and monogram system for a design consultancy.'},
+  {cat:'Motion Graphics', title:'Altitude Product Reel', client:'Altitude App', timeline:'3 weeks', service:'Motion Graphics', img:'https://images.unsplash.com/photo-1626785774573-4b799315345d?q=80&w=800&auto=format&fit=crop', desc:'An animated explainer video that simplified a complex SaaS product for launch day.'},
+  {cat:'Branding', title:'Verve Visual System', client:'Verve Fitness', timeline:'5 weeks', service:'Brand Identity', img:'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=800&auto=format&fit=crop', desc:'Bold, energetic brand identity for a boutique fitness studio chain.'},
+  {cat:'Website', title:'Pixel & Co Store', client:'Pixel & Co', timeline:'6 weeks', service:'Website Design', img:'https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?q=80&w=800&auto=format&fit=crop', desc:'A conversion-focused Shopify storefront with custom animation and product pages.'},
+  {cat:'Logo', title:'Bloombox Emblem', client:'Bloombox', timeline:'2 weeks', service:'Logo Design', img:'https://images.unsplash.com/photo-1621600411688-4be93cd68504?q=80&w=800&auto=format&fit=crop', desc:'A botanical emblem-style logo reflecting the brand\\'s natural, handcrafted feel.'},
+];
+const categories = ['All','Branding','Social Media','Website','Print Design','Logo','Motion Graphics'];
+const filterWrap = document.getElementById('filter-buttons');
+categories.forEach(cat=>{
+  const btn = document.createElement('button');
+  btn.className = "filter-btn px-5 py-2.5 rounded-full text-sm font-medium glass border border-white/10" + (cat==='All' ? ' active':'');
+  btn.textContent = cat; btn.dataset.filter = cat;
+  filterWrap.appendChild(btn);
+});
+const portfolioGrid = document.getElementById('portfolio-grid');
+portfolioItems.forEach((p,i)=>{
+  const item = document.createElement('div');
+  item.className = "portfolio-item reveal rounded-3xl overflow-hidden relative group cursor-pointer border border-white/5";
+  item.dataset.cat = p.cat;
+  item.style.transitionDelay = (i%3)*0.05+'s';
+  item.innerHTML = `
+    <div class="overflow-hidden h-72">
+      <img src="${p.img}" loading="lazy" alt="${p.title} — ${p.cat} project by GRAPHIX WALA" class="w-full h-full object-cover">
+    </div>
+    <div class="overlay absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent flex flex-col justify-end p-6">
+      <span class="text-xs text-primary font-semibold uppercase tracking-wide mb-1">${p.cat}</span>
+      <h3 class="font-display font-semibold text-xl">${p.title}</h3>
+      <span class="inline-flex items-center gap-1 text-xs text-white/70 mt-2">View Case Study <i data-lucide="arrow-up-right" class="w-3 h-3"></i></span>
+    </div>`;
+  item.addEventListener('click', ()=> openModal(p));
+  portfolioGrid.appendChild(item);
+  revealObserver.observe(item);
+});
+
+filterWrap.addEventListener('click', (e)=>{
+  const btn = e.target.closest('.filter-btn'); if(!btn) return;
+  filterWrap.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  const f = btn.dataset.filter;
+  document.querySelectorAll('.portfolio-item').forEach(it=>{
+    it.classList.toggle('hide', !(f==='All' || it.dataset.cat===f));
+  });
+});
+
+/* Modal */
+const modal = document.getElementById('project-modal');
+function openModal(p){
+  document.getElementById('modal-img').src = p.img;
+  document.getElementById('modal-img').alt = p.title;
+  document.getElementById('modal-cat').textContent = p.cat;
+  document.getElementById('modal-title').textContent = p.title;
+  document.getElementById('modal-desc').textContent = p.desc;
+  document.getElementById('modal-client').textContent = p.client;
+  document.getElementById('modal-timeline').textContent = p.timeline;
+  document.getElementById('modal-service').textContent = p.service;
+  modal.classList.remove('hidden-modal');
+  document.body.style.overflow = 'hidden';
+}
+function closeModal(){ modal.classList.add('hidden-modal'); document.body.style.overflow = ''; }
+document.getElementById('modal-close').addEventListener('click', closeModal);
+modal.addEventListener('click', (e)=>{ if(e.target === modal) closeModal(); });
+document.addEventListener('keydown', (e)=>{ if(e.key==='Escape') closeModal(); });
+
+/* Process */
+const processSteps = [
+  {title:'Discover', icon:'compass', desc:'We learn your business, goals, and audience through a deep discovery call.'},
+  {title:'Research', icon:'search', desc:'Competitor and market research to find the angle that makes you stand out.'},
+  {title:'Design', icon:'pen-tool', desc:'Concepts, moodboards, and iterations refined with your feedback.'},
+  {title:'Develop', icon:'code-2', desc:'Approved designs are built into fast, functional, responsive products.'},
+  {title:'Launch', icon:'rocket', desc:'A tested, polished release — on time, with zero surprises.'},
+  {title:'Support', icon:'life-buoy', desc:'Ongoing optimization, updates, and support after go-live.'},
+];
+const processList = document.getElementById('process-list');
+processList.innerHTML = `<div class="absolute left-4 md:left-1/2 top-0 bottom-0 w-px timeline-line md:-translate-x-1/2"></div>`;
+processSteps.forEach((step,i)=>{
+  const isLeft = i % 2 === 0;
+  const row = document.createElement('div');
+  row.className = `reveal relative flex md:items-center mb-12 last:mb-0 md:justify-between ${isLeft ? '' : 'md:flex-row-reverse'}`;
+  row.innerHTML = `
+    <div class="hidden md:block w-[42%]"></div>
+    <div class="absolute left-4 md:left-1/2 -translate-x-1/2 w-9 h-9 rounded-full bg-primary text-black flex items-center justify-center font-display font-bold text-sm z-10 shrink-0">${i+1}</div>
+    <div class="ml-14 md:ml-0 md:w-[42%] glass rounded-2xl p-6 border border-white/5">
+      <div class="flex items-center gap-3 mb-2">
+        <i data-lucide="${step.icon}" class="w-5 h-5 text-primary"></i>
+        <h3 class="font-display font-semibold text-lg">${step.title}</h3>
+      </div>
+      <p class="text-sm text-white/50 leading-relaxed">${step.desc}</p>
+    </div>`;
+  processList.appendChild(row);
+  revealObserver.observe(row);
+});
+
+/* Testimonials */
+const testimonials = [
+  {name:'Ananya Sharma', role:'Founder, Urban Leaf Cafe', img:'https://randomuser.me/api/portraits/women/65.jpg', text:'GRAPHIX WALA completely transformed our social presence. Bookings are up and our brand finally feels premium.'},
+  {name:'Rohan Mehta', role:'CEO, Nexora Tech', img:'https://randomuser.me/api/portraits/men/54.jpg', text:'The rebrand exceeded every expectation. Communication was fast, and the design quality was genuinely world-class.'},
+  {name:'Priya Nair', role:'Marketing Head, Strata Group', img:'https://randomuser.me/api/portraits/women/22.jpg', text:'Our new website loads instantly and converts far better than the old one. The team clearly understands both design and performance.'},
+  {name:'Karan Verma', role:'Founder, Verve Fitness', img:'https://randomuser.me/api/portraits/men/78.jpg', text:'From logo to launch, everything felt handled by true professionals. Highly recommend for any growing brand.'},
+];
+const track = document.getElementById('testimonial-track');
+const dotsWrap = document.getElementById('testimonial-dots');
+let tIndex = 0;
+function renderTestimonial(idx){
+  const t = testimonials[idx];
+  track.innerHTML = `
+    <div class="reveal-scale in">
+      <i data-lucide="quote" class="w-8 h-8 text-primary mx-auto mb-6"></i>
+      <p class="text-xl md:text-2xl font-display leading-relaxed mb-8">"${t.text}"</p>
+      <img src="${t.img}" alt="${t.name}" loading="lazy" class="w-14 h-14 rounded-full mx-auto mb-3 object-cover">
+      <p class="font-semibold">${t.name}</p>
+      <p class="text-xs text-white/50">${t.role}</p>
+    </div>`;
+  lucide.createIcons();
+  dotsWrap.querySelectorAll('.dot').forEach((d,i)=> d.classList.toggle('active', i===idx));
+}
+testimonials.forEach((_,i)=>{
+  const d = document.createElement('button');
+  d.className = "dot w-2.5 h-2.5 rounded-full bg-white/20" + (i===0?' active':'');
+  d.setAttribute('aria-label', 'Show testimonial '+(i+1));
+  d.addEventListener('click', ()=>{ tIndex=i; renderTestimonial(tIndex); });
+  dotsWrap.appendChild(d);
+});
+renderTestimonial(0);
+setInterval(()=>{ tIndex = (tIndex+1) % testimonials.length; renderTestimonial(tIndex); }, 5500);
+
+/* Pricing */
+const plans = [
+  {name:'Starter', price:'₹14,999', period:'/mo', desc:'For new businesses needing core design essentials.', features:['Logo & basic brand kit','2 social media posts / week','1 landing page','Email support','Monthly performance report'], cta:'Get Started', featured:false},
+  {name:'Professional', price:'₹34,999', period:'/mo', desc:'Our most popular plan for growing brands.', features:['Full brand identity system','Daily social media management','5-page responsive website','Google & Meta ads management','Priority support & strategy calls','Basic SEO setup'], cta:'Get Started', featured:true},
+  {name:'Enterprise', price:'Custom', period:'', desc:'For established businesses needing full-scale support.', features:['Dedicated creative + dev team','Unlimited design requests','Custom web application development','Advanced SEO & PPC strategy','Dedicated account manager','24/7 priority support'], cta:'Contact Sales', featured:false},
+];
+const pricingGrid = document.getElementById('pricing-grid');
+plans.forEach(p=>{
+  const card = document.createElement('div');
+  card.className = `price-card reveal rounded-4xl p-8 flex flex-col ${p.featured ? 'featured bg-primary text-black shadow-glow lg:-translate-y-4 border-2 border-primary' : 'glass border border-white/10'}`;
+  card.innerHTML = `
+    ${p.featured ? `<span class="self-start bg-black text-primary text-xs font-bold px-3 py-1.5 rounded-full mb-5 uppercase tracking-wide">Most Popular</span>` : ''}
+    <h3 class="font-display font-bold text-2xl mb-2">${p.name}</h3>
+    <p class="text-sm ${p.featured ? 'text-black/70':'text-white/50'} mb-6">${p.desc}</p>
+    <div class="mb-7"><span class="font-display font-bold text-4xl">${p.price}</span><span class="${p.featured?'text-black/60':'text-white/40'} text-sm">${p.period}</span></div>
+    <ul class="space-y-3 mb-8 flex-1">
+      ${p.features.map(f=>`<li class="flex items-start gap-3 text-sm"><i data-lucide="check-circle-2" class="w-4 h-4 ${p.featured?'text-black':'text-primary'} shrink-0 mt-0.5"></i><span>${f}</span></li>`).join('')}
+    </ul>
+    <a href="#contact" class="${p.featured ? 'bg-black text-primary hover:bg-support' : 'btn-primary'} noise-btn text-center py-3.5 rounded-full text-sm font-semibold transition-colors">${p.cta}</a>`;
+  pricingGrid.appendChild(card);
+});
+
+/* FAQ */
+const faqs = [
+  {q:'How long does a typical branding project take?', a:'Most full brand identity projects take 3–6 weeks depending on scope, from discovery to final delivery of all assets and guidelines.'},
+  {q:'Do you offer ongoing support after launch?', a:'Yes — every plan includes a support window post-launch, and our Professional and Enterprise plans include ongoing dedicated support.'},
+  {q:'Can I upgrade my plan later?', a:'Absolutely. You can move between Starter, Professional, and Enterprise at any time as your needs grow.'},
+  {q:'What industries do you work with?', a:'We\\'ve delivered projects across fintech, hospitality, real estate, fitness, retail, and SaaS — our design process adapts to any industry.'},
+  {q:'Do you provide the source files?', a:'Yes, you receive full ownership of all final source files, fonts, and brand guidelines upon project completion and payment.'},
+];
+const faqList = document.getElementById('faq-list');
+faqs.forEach((f,i)=>{
+  const item = document.createElement('div');
+  item.className = "faq-item reveal glass rounded-2xl border border-white/10 overflow-hidden";
+  item.innerHTML = `
+    <button class="faq-toggle w-full flex items-center justify-between gap-4 p-5 text-left">
+      <span class="font-medium">${f.q}</span>
+      <i data-lucide="plus" class="faq-icon w-5 h-5 text-primary shrink-0"></i>
+    </button>
+    <div class="faq-answer px-5"><p class="text-sm text-white/55 leading-relaxed pb-5">${f.a}</p></div>`;
+  item.querySelector('.faq-toggle').addEventListener('click', ()=>{
+    const wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(fi=>fi.classList.remove('open'));
+    if(!wasOpen) item.classList.add('open');
+  });
+  faqList.appendChild(item);
+});
+
+/* Blog */
+const blogPosts = [
+  {title:'5 Branding Mistakes Startups Make Early On', cat:'Branding', date:'Jun 18, 2026', img:'https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=800&auto=format&fit=crop', excerpt:'Avoid these common pitfalls that quietly cost founders credibility and customers.'},
+  {title:'Why Core Web Vitals Matter for SEO in 2026', cat:'SEO', date:'Jun 05, 2026', img:'https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=800&auto=format&fit=crop', excerpt:'A practical breakdown of what actually moves the needle on Google rankings today.'},
+  {title:'The Anatomy of a High-Converting Landing Page', cat:'Web Design', date:'May 22, 2026', img:'https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop', excerpt:'Structure, copy, and design choices that consistently turn visitors into leads.'},
+];
+const blogGrid = document.getElementById('blog-grid');
+blogPosts.forEach((b,i)=>{
+  const card = document.createElement('article');
+  card.className = "blog-card reveal glass rounded-3xl overflow-hidden border border-white/5";
+  card.style.transitionDelay = (i%3)*0.06+'s';
+  card.innerHTML = `
+    <img src="${b.img}" loading="lazy" alt="${b.title}" class="w-full h-52 object-cover">
+    <div class="p-6">
+      <div class="flex items-center gap-3 text-xs text-white/40 mb-3">
+        <span class="text-primary font-semibold">${b.cat}</span><span>•</span><span>${b.date}</span>
+      </div>
+      <h3 class="font-display font-semibold text-lg mb-3 leading-snug">${b.title}</h3>
+      <p class="text-sm text-white/50 leading-relaxed mb-4">${b.excerpt}</p>
+      <a href="#" class="text-sm font-semibold text-primary inline-flex items-center gap-1 hover:gap-2 transition-all">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+    </div>`;
+  blogGrid.appendChild(card);
+});
+
+/* Re-run icons + observers after dynamic render */
+lucide.createIcons();
+document.querySelectorAll('.reveal, .reveal-scale').forEach(el=>revealObserver.observe(el));
+
+/* Forms (placeholder submit handlers) */
+document.getElementById('contact-form').addEventListener('submit', (e)=>{
+  e.preventDefault();
+  document.getElementById('form-success').classList.remove('hidden');
+  e.target.reset();
+  setTimeout(()=> document.getElementById('form-success').classList.add('hidden'), 4000);
+});
+document.getElementById('newsletter-form').addEventListener('submit', (e)=>{
+  e.preventDefault();
+  document.getElementById('newsletter-success').classList.remove('hidden');
+  e.target.reset();
+});
+
+/* Live chat toggle */
+const chatToggle = document.getElementById('chat-toggle');
+const chatBox = document.getElementById('chat-box');
+chatToggle.addEventListener('click', ()=> chatBox.classList.toggle('hidden'));
+</script>
+</body>
+</html>
